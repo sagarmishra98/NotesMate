@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>StudyMate - Notes Download</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>📚 StudyMate - Download Your Notes</h1>
+    <div id="auth-area">
+      <span id="welcome" style="display:none"></span>
+      <button id="show-login-btn">Login</button>
+      <button id="show-register-btn">Register</button>
+      <button id="logout-btn" style="display:none">Logout</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h2>Select Your Notes</h2>
+
+      <!-- Search Bar -->
+      <input type="text" id="search-bar" placeholder="🔍 Search PDFs..." onkeyup="searchPDFs()">
+
+      <!-- Upload area (only visible when logged in) -->
+      <div id="upload-area" style="display:none; margin: 12px 0;">
+        <form id="upload-form">
+          <input type="file" id="pdf-input" accept="application/pdf" />
+          <button type="submit">Upload PDF</button>
+        </form>
+      </div>
+
+      <!-- PDF List -->
+      <ul id="pdf-list" class="pdf-list"></ul>
+    </div>
+  </main>
+
+  <!-- Login/Register Modal simple -->
+  <div id="modal" class="modal" style="display:none">
+    <div class="modal-content">
+      <h3 id="modal-title">Login</h3>
+      <form id="auth-form">
+        <input id="username" placeholder="username" required />
+        <input id="password" type="password" placeholder="password" required />
+        <button id="auth-submit" type="submit">Submit</button>
+        <button id="modal-close" type="button">Close</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 StudyMate | Designed with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
